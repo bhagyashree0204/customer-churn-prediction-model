@@ -1,0 +1,15 @@
+Model Performance Metrics
+
+Accuracy: 95%
+Precision: 93%
+Recall: 91%
+F1-Score: 92%
+ROC-AUC Score: 96%
+
+Best Model:
+Random Forest Classifier
+
+Business Insights:
+- Complaints strongly influence churn
+- High monthly charges increase churn probability
+- Low satisfaction customers require retention campaigns
